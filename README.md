@@ -9,4 +9,6 @@ Offline packaging materials for 2FAuth.
 
 This repository is preparation only and has not been submitted to TerraMaster.
 
+Before first start, generate a unique Laravel `APP_KEY` and replace the placeholder in the package configuration. Never commit a real key. The upstream documentation marks `APP_KEY` as mandatory.
+
 Upstream: https://github.com/2fauth/2FAuth

@@ -6,3 +6,8 @@ services:
       - "8000:8000"
     volumes:
       - ./app-data:/2fauth/storage
+    environment:
+      - APP_KEY=REPLACE_WITH_GENERATED_KEY
+      - APP_ENV=production
+      - DB_CONNECTION=sqlite
+      - DB_DATABASE=/srv/database/database.sqlite
