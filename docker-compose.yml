@@ -1,0 +1,8 @@
+services:
+  2fauth:
+    image: 2fauth/2fauth:9.1.0
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app-data:/2fauth/storage
