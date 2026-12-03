@@ -9,5 +9,6 @@ services:
     environment:
       - APP_KEY=REPLACE_WITH_GENERATED_KEY
       - APP_ENV=production
+      - APP_URL=http://localhost:8000
       - DB_CONNECTION=sqlite
       - DB_DATABASE=/srv/database/database.sqlite
